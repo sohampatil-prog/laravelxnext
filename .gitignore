@@ -1,0 +1,52 @@
+# ============================================
+# LARAVEL
+# ============================================
+
+todo-laravel/vendor/
+todo-laravel/.env
+todo-laravel/.env.backup
+todo-laravel/.env.production
+todo-laravel/node_modules/
+todo-laravel/public/hot
+todo-laravel/public/storage
+todo-laravel/storage/*.key
+todo-laravel/storage/app/public/*
+todo-laravel/storage/framework/cache/*
+todo-laravel/storage/framework/sessions/*
+todo-laravel/storage/framework/views/*
+todo-laravel/storage/logs/*
+todo-laravel/bootstrap/cache/*
+todo-laravel/.phpunit.result.cache
+todo-laravel/Homestead.json
+todo-laravel/Homestead.yaml
+todo-laravel/.php-cs-fixer.cache
+todo-laravel/.phpunit.cache
+
+# ============================================
+# NEXT.JS
+# ============================================
+
+todo-nextjs/.next/
+todo-nextjs/out/
+todo-nextjs/node_modules/
+todo-nextjs/.env.local
+todo-nextjs/.env.development.local
+todo-nextjs/.env.test.local
+todo-nextjs/.env.production.local
+todo-nextjs/npm-debug.log*
+todo-nextjs/yarn-debug.log*
+todo-nextjs/yarn-error.log*
+todo-nextjs/.pnp
+todo-nextjs/.pnp.js
+
+# ============================================
+# GENERAL
+# ============================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.zip
+*.tar.gz
+.vscode/settings.json
