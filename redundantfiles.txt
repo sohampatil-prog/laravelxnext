@@ -1,0 +1,34 @@
+todo-laravel/
+│
+├── resources/                  ← entire folder — we use Next.js for UI
+│   ├── views/
+│   ├── css/
+│   └── js/
+│
+├── database/
+│   ├── seeders/                ← not used
+│   └── factories/              ← not used
+│
+├── tests/                      ← entire folder — no tests written
+│   ├── Feature/
+│   └── Unit/
+│
+├── vite.config.js              ← only for blade views, useless for APIs
+├── phpunit.xml                 ← testing config, not used
+├── .editorconfig               ← code style preferences, not required
+└── Homestead.yaml              ← vagrant VM config, we use XAMPP
+
+------nextjs redundant files-------------------
+
+todo-nextjs/
+│
+├── public/                     ← only has default Next.js icons
+│   ├── next.svg
+│   └── vercel.svg
+│
+├── src/app/
+│   └── fonts/                  ← Geist fonts loaded by default, not needed
+│
+├── eslint.config.mjs           ← code linting rules, not required to run
+├── jsconfig.json               ← path aliases config, not required
+└── next.config.mjs             ← empty config, only needed for customization
